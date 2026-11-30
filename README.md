@@ -1,13 +1,9 @@
+https://carlinhamonise-lamin.github.io/epic-vault-site/
 # EPIC VAULT — TCG Pokémon & Colecionáveis 3D
 
+🔗 **Acesse o site online:** [Clique aqui para ver a vitrine do EPIC VAULT]([https://seu-usuario.github.io/epic-vault/](https://carlinhamonise-lamin.github.io/epic-vault-site/))
+
 > **Status do projeto:** Em desenvolvimento (versão inicial da vitrine)
-
-Projeto front-end de uma loja virtual voltada para cartas de **Pokémon TCG** e **colecionáveis 3D**, desenvolvido como prática inicial no curso de Engenharia da Computação.
-
-## O que já foi implementado
-* **Estrutura e layout responsivo (`index.html`):** Cabeçalho fixo com identidade visual, banner principal (*Hero Section*), vitrine de produtos em grade e rodapé.
-* **Estilização moderna:** Tema escuro com gradientes, cartões com efeito *glassmorphism*, tipografia (`Poppins` e `Inter`) e ícones via FontAwesome, utilizando **Tailwind CSS**.
-* **Vitrine dinâmica com JavaScript:** Renderização automática dos produtos a partir de uma lista em JS, exibição de raridade, preço e controle de estoque em tempo real ao adicionar itens ao carrinho ("Cofre").
 
 ## Próximos passos planejados
 * Criar a janela/modal do carrinho ("Cofre") para listar os itens adicionados, permitir remover produtos e calcular o valor total.
